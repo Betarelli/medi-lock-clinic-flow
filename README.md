@@ -1,54 +1,104 @@
-# 🔒 MediLock — Copiloto Clínico com Acesso em Sala por Token
-
-> **"O histórico médico nas mãos do paciente; insights rastreáveis na tela do doutor."**  
-> Projeto desenvolvido durante o **Hack Inova OS 2.0 (HealthTech)** — Universidade Anhembi Morumbi (Campus Av. Paulista).
-
-🔗 **Protótipo Funcional Online:** [https://medi-lock-clinic-flow.lovable.app/](https://medi-lock-clinic-flow.lovable.app/)
+<p align="center">
+  <a href="#português-pt-br"><strong>Português (PT-BR)</strong></a> &nbsp;|&nbsp;
+  <a href="#english-en-us"><strong>English (EN-US)</strong></a>
+</p>
 
 ---
 
-## 🏆 O Hackathon e o Desafio
+# Português (PT-BR)
 
-O **Hack Inova OS 2.0** desafiou os estudantes a aplicarem Inteligência Artificial prática para transformar a área da saúde. 
+## MediLock — Copiloto Clínico com Acesso em Sala por Token Efêmero
 
-Nossa equipe trabalhou no **Desafio 04 — Copiloto Clínico Seguro**, com foco em resolver a sobrecarga de informações médicas e garantir a privacidade e segurança dos dados dos pacientes:
-* **Rastreabilidade Documental:** Toda informação clínica consolidada deve apontar exatamente para o documento e página de origem.
-* **Trava Anti-Alucinação:** O sistema descarta e bloqueia automaticamente qualquer sugestão que não possua respaldo em exames e laudos recentes.
-* **Supervisão Humana Obrigatória:** A IA atua apenas como copiloto de suporte; a validação final cabe 100% ao médico, que decide aceitar ou ignorar cada ponto.
+> *"O histórico médico nas mãos do paciente; insights rastreáveis na tela do médico."*
+
+Protótipo funcional desenvolvido durante o **Hack Inova OS 2.0 (HealthTech)** — Universidade Anhembi Morumbi (Campus Av. Paulista), respondendo ao **Desafio 04 — Copiloto Clínico Seguro**.
+
+- **Protótipo Funcional Online:** [medi-lock-clinic-flow.lovable.app](https://medi-lock-clinic-flow.lovable.app/)
+
+### O Problema e a Proposta
+
+Em consultas médicas, pacientes frequentemente chegam com laudos e receitas fragmentados, enquanto profissionais têm pouco tempo para consolidar o histórico sem abrir mão de privacidade e confiabilidade.
+
+O **MediLock** propõe uma experiência pré-consulta baseada em três pilares:
+
+1. **Cofre sob controle do paciente:** envio prévio de exames e receitas para organização estruturada, mantendo os dados bloqueados antes do atendimento.
+2. **Acesso presencial por token efêmero:** o médico visualiza o histórico apenas em sala, após o paciente informar um código temporário (ex.: `849-201`) ou QR Code.
+3. **Copiloto rastreável com supervisão humana:** toda informação destacada aponta para o documento de origem, bloqueia inferências sem lastro em exames e mantém a decisão clínica 100% sob controle do médico. Ao encerrar a consulta, o token expira e o cofre volta a ser trancado.
+
+### Validação com Usuários (N = 27)
+
+Durante a maratona, realizamos pesquisa com 27 respondentes para validar o problema e o modelo de privacidade:
+
+- **70,4%** perdem tempo relevante em consultas procurando exames ou repetindo histórico.
+- **66,7%** já passaram por dificuldades por esquecer laudos ou receitas em papel.
+- **88,9%** declararam intenção de uso do envio antecipado com liberação presencial por código.
+- **51,9%** condicionaram a adesão à garantia explícita de que os dados fiquem inacessíveis fora da consulta.
+
+### UI/UX, Acessibilidade e Prototipagem
+
+- **Prototipagem Funcional:** interface construída com fluxo assistido por IA no **Lovable**, orientada a clareza de fluxos e separação visual entre **Modo Paciente** e **Modo Médico**.
+- **Acessibilidade Nativa:** alto contraste, navegação por teclado e leitura em voz alta do token e dos alertas clínicos.
+- **Conceito de Segurança Zero-Trust:** arquitetura planejada com banco relacional, *Row Level Security (RLS)* e registro de auditoria vinculado a sessões ativas.
+
+### Telas do Protótipo
+
+<!-- OPCIONAL: No editor do GitHub, apague esta linha e cole (Ctrl+V) 1 ou 2 prints das telas do Modo Paciente e Modo Médico -->
+
+### Créditos Acadêmicos
+
+Projeto desenvolvido no **Hack Inova OS 2.0** — Estudantes de Ciência da Computação, **Universidade Anhembi Morumbi**.
+
+**Equipe (ordem alfabética):**
+- Enrico Rodrigues da Silva
+- Gustavo Betarelli Leite
+- Leonardo Jorge Nobre de Lima
 
 ---
 
-## 💡 O que é o MediLock?
+# English (EN-US)
 
-O **MediLock** é uma plataforma de inteligência pré-consulta que organiza laudos e receitas fragmentados sem expor os dados do paciente fora do momento de atendimento:
+## MediLock — Clinical Copilot with Ephemeral In-Room Token Access
 
-1. **Envio Prévio e Cofre Trancado:** O paciente envia PDFs de laudos ou fotos de receitas antigas via WhatsApp ou web. Os arquivos são processados e armazenados em um cofre digital criptografado, permanecendo inacessíveis para terceiros antes do atendimento.
-2. **Aperto de Mão Digital em Sala:** O médico só consegue abrir o histórico quando o paciente está fisicamente no consultório e fornece um **Token numérico efêmero (ex.: `849-201`)** ou apresenta um QR Code.
-3. **Consulta Ágil e Fechamento Seguro:** O profissional acessa uma linha do tempo com alertas rastreáveis. Ao finalizar o atendimento, o token expira imediatamente, o cofre é trancado e um registro de auditoria é gravado.
+> *"Medical history in the patient's hands; traceable insights on the doctor's screen."*
 
----
+Functional prototype built during **Hack Inova OS 2.0 (HealthTech)** at Universidade Anhembi Morumbi (São Paulo, Brazil) for **Challenge 04 — Safe Clinical Copilot**.
 
-## 📊 Validação Real ($N = 27$)
+- **Live Functional Prototype:** [medi-lock-clinic-flow.lovable.app](https://medi-lock-clinic-flow.lovable.app/)
 
-Durante a maratona, aplicamos uma pesquisa com 27 respondentes para validar o problema e a solução:
-* **70,4%** dos pacientes perdem tempo substancial em consultas procurando exames ou repetindo histórico.
-* **66,7%** já enfrentaram apuros por esquecer laudos e receitas em papel.
-* **88,9%** afirmaram intenção de uso do envio antecipado com liberação presencial por código.
-* **51,9%** condicionaram a adesão à garantia explícita de que ninguém verá seus dados fora da consulta, validando o conceito de acesso estritamente presencial via Token.
+### Problem & Solution
 
----
+During medical appointments, patients often carry fragmented lab reports and prescriptions while clinicians have limited time to review history without compromising privacy or clinical accuracy.
 
-## ⚙️ Tecnologias e Implementação
+**MediLock** introduces a pre-consultation workflow grounded in three principles:
 
-* **Frontend e Interatividade:** Desenvolvido no [Lovable](https://lovable.app/) com foco em usabilidade, diferenciação cromática entre Modo Médico e Modo Paciente, e acessibilidade nativa (alto contraste, navegação por teclado e síntese de voz para leitura do token e alertas).
-* **Arquitetura de Dados Zero-Trust:** Modelagem de segurança com banco relacional e regras de **Row Level Security (RLS)**, garantindo que registros clínicos só sejam consultados durante sessões ativas e com token válido.
-* **Automação e Ingestão:** Fluxo planejado para captura de anexos via Webhook no WhatsApp, OCR e extração estruturada de evidências clínicas.
+1. **Patient-owned vault:** patients upload exams and prescriptions beforehand into a locked digital vault inaccessible outside the consultation.
+2. **In-room ephemeral token handshake:** clinicians only access the timeline when the patient shares a short-lived numeric token (e.g., `849-201`) or QR Code in person.
+3. **Traceable copilot with human-in-the-loop oversight:** every surfaced insight references its source document, discards unsupported suggestions, and keeps clinical decisions strictly with the physician. Once the visit ends, the token expires immediately.
 
----
+### User Validation (N = 27)
 
-## 👥 Equipe
+A survey with 27 participants conducted during the hackathon validated both the pain point and the privacy model:
 
-Estudantes de **Ciência da Computação (Turno Noturno) — Universidade Anhembi Morumbi**:
-* **Gustavo Betarelli Leite** — RA: 12526130738
-* **Enrico Rodrigues da Silva** — RA: 12526175153
-* **Leonardo Jorge Nobre de Lima** — RA: 12526143614
+- **70.4%** lose significant consultation time searching for exams or repeating medical history.
+- **66.7%** have experienced issues after forgetting paper reports or prescriptions.
+- **88.9%** reported willingness to use pre-visit uploads unlocked via an in-room code.
+- **51.9%** required explicit assurance that no third party can view their data outside the consultation.
+
+### UI/UX, Accessibility & Prototyping
+
+- **Functional Prototyping:** built using AI-assisted workflows in **Lovable**, focused on UX clarity and distinct visual modes for **Patient** and **Doctor** roles.
+- **Built-in Accessibility:** high contrast, keyboard navigation, and speech synthesis for reading tokens and clinical alerts aloud.
+- **Zero-Trust Architecture Concept:** designed around relational storage with Row Level Security (RLS) and session-scoped audit logging.
+
+### Prototype Screens
+
+<!-- OPTIONAL: In the GitHub editor, replace this line by pasting (Ctrl+V) 1 or 2 screenshots of the Patient and Doctor views -->
+
+### Academic Credits
+
+Developed during **Hack Inova OS 2.0** — Computer Science students, **Universidade Anhembi Morumbi**.
+
+**Team (alphabetical order):**
+- Enrico Rodrigues da Silva
+- Gustavo Betarelli Leite
+- Leonardo Jorge Nobre de Lima
