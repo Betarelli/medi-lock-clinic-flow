@@ -1,4 +1,4 @@
-<p align="center">
+<img width="1904" height="911" alt="image" src="https://github.com/user-attachments/assets/ee6b0dec-7b67-4fac-8af3-78d7ad76fbdb" /><p align="center">
   <a href="#português-pt-br"><strong>Português (PT-BR)</strong></a> &nbsp;|&nbsp;
   <a href="#english-en-us"><strong>English (EN-US)</strong></a>
 </p>
@@ -42,7 +42,10 @@ Durante a maratona, realizamos pesquisa com 27 respondentes para validar o probl
 
 ### Telas do Protótipo
 
-<!-- OPCIONAL: No editor do GitHub, apague esta linha e cole (Ctrl+V) 1 ou 2 prints das telas do Modo Paciente e Modo Médico -->
+<img width="1904" height="911" alt="image" src="https://github.com/user-attachments/assets/2c3d3a23-1393-4375-9b74-91db20d73806" />
+<img width="1897" height="908" alt="image" src="https://github.com/user-attachments/assets/b22a8a1a-8821-4d96-9d00-f2389fc50cfb" />
+
+
 
 ### Créditos Acadêmicos
 
@@ -92,7 +95,8 @@ A survey with 27 participants conducted during the hackathon validated both the 
 
 ### Prototype Screens
 
-<!-- OPTIONAL: In the GitHub editor, replace this line by pasting (Ctrl+V) 1 or 2 screenshots of the Patient and Doctor views -->
+<img width="1904" height="911" alt="image" src="https://github.com/user-attachments/assets/2c3d3a23-1393-4375-9b74-91db20d73806" />
+<img width="1897" height="908" alt="image" src="https://github.com/user-attachments/assets/b22a8a1a-8821-4d96-9d00-f2389fc50cfb" />
 
 ### Academic Credits
 
