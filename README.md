@@ -1,4 +1,4 @@
-<img width="1904" height="911" alt="image" src="https://github.com/user-attachments/assets/ee6b0dec-7b67-4fac-8af3-78d7ad76fbdb" /><p align="center">
+
   <a href="#português-pt-br"><strong>Português (PT-BR)</strong></a> &nbsp;|&nbsp;
   <a href="#english-en-us"><strong>English (EN-US)</strong></a>
 </p>
