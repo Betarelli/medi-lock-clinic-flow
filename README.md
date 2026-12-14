@@ -1,4 +1,4 @@
-
+<p align="center">
   <a href="#português-pt-br"><strong>Português (PT-BR)</strong></a> &nbsp;|&nbsp;
   <a href="#english-en-us"><strong>English (EN-US)</strong></a>
 </p>
